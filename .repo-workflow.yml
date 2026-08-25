@@ -1,0 +1,14 @@
+version: 1
+repository: itzrajith/Trello-Release-Notes-Generator
+default_branch: master
+workflow:
+  skill: repo-first-workflow
+  branch_first: true
+
+release_control:
+  version: 1
+  deployable: false
+  reason: legacy-utility-no-active-production-target
+  production_trigger: none
+  github_actions: prohibited
+  preview_deployments: prohibited
